@@ -14,7 +14,7 @@ This repository contains machine learning projects evaluated on different datase
 
 ## Machine Learning Algorithms
 
-- [K-Nearest Neighbors (KNN)](./Machine-Learning-Algorithms/KNN.ipynb): A NumPy implementation evaluated on the Kaggle breast cancer dataset.
+- [K-Nearest Neighbors (KNN)](./Machine-Learning-Algorithms/KNN.ipynb): Implemented KNN from scratch using NumPy, including Euclidean distance calculations, nearest-neighbor selection, and majority voting. Evaluated the classifier on Kaggle's breast cancer dataset.
 
 ## Data Sources
 
