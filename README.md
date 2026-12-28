@@ -1,6 +1,6 @@
 # ML Practice
 
-This repository is where I practice machine learning. More projects will be added over time.
+This repository contains machine learning projects evaluated on different datasets, plus a `Machine-Learning-Algorithms` folder for algorithms implemented from scratch. More projects will be added over time.
 
 ## Projects
 
@@ -12,8 +12,13 @@ This repository is where I practice machine learning. More projects will be adde
 
 - [Diabetes progression regression](./diabetes-regression): A regression project comparing **Linear, Ridge, Lasso and Elastic Net** models with degree-2 polynomial features to predict disease progression. It includes EDA, repeated k-fold cross-validation and coefficient comparison, showing how regularisation reduces overfitting.
 
+## Machine Learning Algorithms
+
+- [K-Nearest Neighbors (KNN)](./Machine-Learning-Algorithms/KNN.ipynb): A NumPy implementation evaluated on the Kaggle breast cancer dataset.
+
 ## Data Sources
 
+- **Breast cancer diagnosis:** [Kaggle - Breast Cancer Wisconsin (Diagnostic) Data Set](https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data)
 - **Titanic:** [Kaggle - Titanic: Machine Learning from Disaster](https://www.kaggle.com/c/titanic)
 - **NYC Yellow Taxi Trips:** [NYC TLC Trip Record Data](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page) - September 2026 Yellow Taxi trip records
 - **Hotel booking demands:** [Kaggle - Hotel Booking Demand](https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand)
