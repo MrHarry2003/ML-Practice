@@ -18,6 +18,8 @@ This repository contains machine learning projects evaluated on different datase
 
 - [K-Means Clustering](./Machine-Learning-Algorithms/K-means-clustering.ipynb): Implemented K-Means from scratch using NumPy, including Euclidean distance calculations, cluster assignment, and centroid updates. Evaluated it visually on a randomly generated dataset.
 
+- [DBSCAN](./Machine-Learning-Algorithms/DBSCAN.ipynb): Implemented density-based clustering from scratch using NumPy, including eps-neighborhood searches, core-point detection, density-connected cluster formation, border-point handling, and noise identification. Evaluated it on a randomly generated two-moon dataset.
+
 ## Data Sources
 
 - **Breast cancer diagnosis:** [Kaggle - Breast Cancer Wisconsin (Diagnostic) Data Set](https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data)
