@@ -20,6 +20,8 @@ This repository contains machine learning projects evaluated on different datase
 
 - [DBSCAN](./Machine-Learning-Algorithms/DBSCAN.ipynb): Implemented density-based clustering from scratch using NumPy, including eps-neighborhood searches, core-point detection, density-connected cluster formation, border-point handling, and noise identification. Evaluated it on a randomly generated two-moon dataset.
 
+- [Hierarchical Clustering](./Machine-Learning-Algorithms/hierarchical-clustering.ipynb): Implemented agglomerative hierarchical clustering from scratch using NumPy, with Ward linkage, dendrogram construction, and silhouette-score evaluation. Evaluated it on a randomly generated blob dataset.
+
 ## Data Sources
 
 - **Breast cancer diagnosis:** [Kaggle - Breast Cancer Wisconsin (Diagnostic) Data Set](https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data)
